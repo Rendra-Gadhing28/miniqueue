@@ -1,0 +1,14 @@
+# Environment variables (jangan pernah commit .env asli!)
+.env
+
+# Binary & build artifacts
+bin/
+*.exe
+*.out
+coverage.out
+
+# OS & IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
